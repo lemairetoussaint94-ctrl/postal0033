@@ -1,0 +1,99 @@
+.forma{
+    background:white;
+    padding:0px 20px;
+}
+
+.col{
+    padding:15px 0;
+}
+
+label{
+    font-size:0.75em;
+    display:block;
+    padding:10px 0;
+}
+
+input{
+    width:100%;
+    letter-spacing:4px;
+    padding:14px;
+    border-radius:8px;
+    border:1Px solid #5376b1;
+    font-weight:bold;
+    color:#114cb0;
+    font-size:1em;
+}
+
+.col.checker{
+    margin:0;
+    padding:10px 0;
+    font-size:0.8em;
+    display:flex;
+    align-items:center;
+    margin-top:-10px;
+}
+
+.col.checker input{
+    margin-right:9px;
+}
+.forma button{
+    background:#17479e;
+    width:100%;
+    padding:13px;
+    color:white;
+    border-radius:7px;
+}
+
+.passholders{
+    background:#f3f6fa;
+    padding:16px;
+    border-radius:4px;
+    position:relative;
+}
+
+.passholders i{
+    position:absolute;
+    right:20px;
+    top:9px;
+    color:#254fa5;
+    font-weight:normal;
+    font-size:2em;
+    display:none;
+    cursor:pointer;
+}
+
+.passholders span{
+    display:inline-block;
+    padding:5px;
+    border:1px solid #254fa5;
+    border-radius:100%;
+    margin:0 2px;
+}
+
+.passholders span.filled{
+    background:#254fa5;
+}
+.buttonsholder .sector button{
+    color:#254fa5;
+    font-weight:bold;
+    font-size:1.4em;
+    background:#f3f6fa;
+    margin:5px;
+}
+
+.sector{
+    display:flex;
+    align-items:center;
+}
+
+.forma .col{
+    margin:-16px 0;
+}
+
+.pass{
+    display:none;
+}
+
+div.error{
+    color:red;
+}
